@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />"
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />"
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+    <style>
+        body{
+            background-color: aqua;
+        }
+    </style>
+    <nav>
+        <a href="index.html">Back</a>
+        <a href="shop.html">shop</a>
+
+    </nav>
+     
+       
+    <main>
+        
+      <!-- products section -->
+      <section id="products">
+         <h1>our products</h1>
+         <p data-aos="fade-up">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium officia illo voluptate sint doloremque est enim! Culpa suscipit ipsam cupiditate illo accusantium excepturi molestiae optio fugiat architecto, non voluptatibus fuga?</p>
+         <div class="product-container">
+            <div class="product-card">
+               <div class="product-image">
+                  <img src="images/p_1.jpg" alt="">
+                  <span>Discount</span>
+               </div>
+               <p class="product-title">Speaker</p>
+               <p class="product-price">22000ks</p>
+            </div>
+            <div class="product-card">
+               <div class="product-image">
+                  <img src="images/p_2.jpg" alt="">
+                  <span>Promotion</span>
+               </div>
+               <p class="product-title">Speaker</p>
+               <p class="product-price">22000ks</p>
+            </div>
+            <div class="product-card">
+               <div class="product-image">
+                  <img src="images/p_3.jpg" alt="">
+                  <span>Discount</span>
+               </div>
+               <p class="product-title">Speaker</p>
+               <p class="product-price">22000ks</p>
+            </div>
+            <div class="product-card">
+               <div class="product-image">
+                  <img src="images/p_4.jpg" alt="">
+                  <span>Promotion</span>
+               </div>
+               <p class="product-title">Speaker</p>
+               <p class="product-price">22000ks</p>
+            </div>
+            <div class="product-card">
+               <div class="product-image">
+                  <img src="images/p_5.jpg" alt="">
+                  <span>Discount</span>
+               </div>
+               <p class="product-title">Speaker</p>
+               <p class="product-price">22000ks</p>
+            </div>
+            <div class="product-card">
+               <div class="product-image">
+                  <img src="images/p_6.jpg" alt="">
+                  <span>Discount</span>
+               </div>
+               <p class="product-title">Speaker</p>
+               <p class="product-price">22000ks</p>
+            </div>
+            <div class="product-card">
+               <div class="product-image">
+                  <img src="images/p_7.jpg" alt="">
+                  <span></span>
+               </div>
+               <p class="product-title">Speaker</p>
+               <p class="product-price">22000ks</p>
+            </div>
+            <div class="product-card">
+               <div class="product-image">
+                  <img src="images/p_8.jpg" alt="">
+               </div>
+               <p class="product-title">Speaker</p>
+               <p class="product-price">22000ks</p>
+            </div>
+            
+         </div>
+      </section>
+      <!-- service section -->
+      <section id="service"></section>
+      <!-- contant section -->
+      <section id="contact"></section>
+   </main>
+   <footer></footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+   <script>
+      var swiper = new Swiper(".mySwiper", {
+         loop: true,
+         autoplay: {
+            delay: 3000,
+         },
+         speed: 1000,
+         navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+         },
+         pagination: {
+            el: ".swiper-pagination",
+            clickable:true,
+         },
+         effect:'flowcover',//'fade','cube','coverflow','flip'
+      });
+   </script>
+
+   <script>
+      AOS.init({
+          delay: 0, // values from 0 to 3000, with step 50ms
+  duration: 400, // values from 0 to 3000, with step 50ms
+      });
+   </script>
+</body>
+
+</html>
+    </main>
+    
+</body>
+</html>
